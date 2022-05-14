@@ -6,4 +6,6 @@ Membri del team e account github:
   * Michelini Massimiliano, Maxmichelini
   * De Munari Mattia, MattiaDeMunari
 
-/*AGGIUNGERE LINK BACKLOG, DEFINITION OF DONE, GIT BRANCHING STRATEGY oppure mettere link documento word*/
+/*
+ AGGIUNGERE LINK BACKLOG, DEFINITION OF DONE, GIT BRANCHING STRATEGY oppure mettere link documento word
+*/
