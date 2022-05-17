@@ -6,6 +6,4 @@ Membri del team e account github:
   * Michelini Massimiliano, Maxmichelini
   * De Munari Mattia, MattiaDeMunari
 
-/*
- AGGIUNGERE LINK BACKLOG, DEFINITION OF DONE, GIT BRANCHING STRATEGY oppure mettere link documento word
-*/
+Link Milestone #4: https://docs.google.com/document/d/1A8LFAxt6y0BqzaHgqo2dudF0c6dBGdlR9hM53877f7k/edit
